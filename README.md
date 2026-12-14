@@ -1,2 +1,10 @@
-# LiuBeiTest
-Test AI models by making 3D LiuBei
+# 刘备测试
+
+使用AI模型+Agent生成刘备跃马檀溪的3D动画。
+
+提示词：
+```
+创建一个 HTML，内容是绘制一个刘备跃马檀溪的3D动画。
+```
+
+
