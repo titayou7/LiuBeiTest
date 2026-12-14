@@ -3,7 +3,7 @@
 > 同一提示词下的生成结果：
 > `创建一个 HTML，内容是绘制一个刘备跃马檀溪的3D动画。`
 
-- 模型：DeepSeek-V4.1-Flash-1017
+- 模型：DeepSeek V4.1 Flash · 1214
 - 形态：**单个 HTML 文件，零外部依赖，可离线双击播放**
 - 时长：28 秒，循环播放，1920×1080 友好（自适应任意窗口与手机竖屏）
 
@@ -15,7 +15,7 @@
 
 ```bash
 python -m http.server 8000
-# 打开 http://localhost:8000/DeepSeekV4.1F1017/index.html
+# 打开 http://localhost:8000/tanxi-1214/index.html
 ```
 
 ## 交互
@@ -56,7 +56,7 @@ python -m http.server 8000
 ## 文件
 
 ```
-DeepSeekV4.1F1017/
+tanxi-1214/
 ├── index.html   # 全部内容（HTML + CSS + JS + GLSL + 音频合成）
 ├── preview.jpg  # 跃马腾空瞬间的界面预览
 └── README.md
